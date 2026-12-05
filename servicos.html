@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços Disponíveis</title>
+    <link rel="stylesheet" href="servicos.css">
+</head>
+
+<body>
+    <div class="caixa-mae">
+
+        <div class="img-luigi"> <img src="img/luigi.png"> </div>
+
+        <div class="caixa-textos">
+            <h1>Serviços Prestados:</h1>
+            <p>
+                Mario e Luigi oferece serviços especializados em novas instalações hidráulicas,
+                atendendo projetos residenciais, comerciais e prediais. Trabalhamos com instalação
+                de tubulações, redes de água fria e quente, sistemas de esgoto, pontos hidráulicos
+                para cozinhas, banheiros, lavanderias e demais ambientes. Nosso compromisso é
+                garantir instalações seguras, eficientes e duradouras, sempre com qualidade,
+                profissionalismo e atenção aos detalhes.</p>
+            <h1>Concertos gerais</h1>
+            <p>
+                Mario e Luigi oferece serviços de consertos e reparos hidráulicos em geral, atendendo residências,
+                comércios e condomínios. Realizamos reparos em vazamentos, troca de torneiras, registros, sifões,
+                tubulações, descargas, caixas acopladas e demais componentes hidráulicos. Trabalhamos com agilidade,
+                qualidade e profissionalismo para solucionar problemas, evitar desperdícios de água e garantir o bom
+                funcionamento de toda a instalação hidráulica.</p>
+            <button onclick="aparecerForm()">Saiba Mais</button>
+
+        </div>
+            
+    </div>
+
+    <div class="caixa-video"> </div>
+    <video src="img/video.mp4" autoplay loop muted></video>
+    <div class="mascara-video-2"></div>
+
+    <form class="formulario" 
+    action="https://formcarry.com/s/5YtVm5tdxwA"
+    method="POST"
+    enctype="multipart/form-data">
+        <input placeholder="Seu nome" type="text" name="nome">
+        <input placeholder="Seu email" type="email" name="email">
+        <textarea name="problema">Digite seu problema</textarea>
+        <button type="submit">Pedir orçamento</button>
+    </form>
+
+    <div onclick="maskButton()" class="mascaraDoForm"></div>
+
+        <script src="servicos.js"></script>
+
+</body>
+
+</html>
